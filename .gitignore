@@ -1,0 +1,18 @@
+# Dependencies
+node_modules/
+
+# Production build
+dist/
+tsconfig.tsbuildinfo
+
+# Environment & Vercel local state
+.env
+.env.*
+.vercel/
+
+# OS & editor files
+.DS_Store
+Thumbs.db
+
+# Unrelated workspace documents
+*.docx
